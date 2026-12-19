@@ -1,0 +1,787 @@
+{
+ "id": "7fJOC9Fx",
+ "role": "edit",
+ "project_type": "website",
+ "version": 1,
+ "signed_current": false,
+ "signoff": null,
+ "signoffs": [],
+ "answers": {},
+ "timing": {
+  "ai_source": "live",
+  "ai_ms": 2412,
+  "first_paint_ms": 61,
+  "build_ms": 2
+ },
+ "refining": false,
+ "published": true,
+ "package_choice": null,
+ "engine": "scopeline-3.0",
+ "brief": {
+  "schema": 3,
+  "project_type": "website",
+  "title": "A website for a bakery",
+  "messages": [
+   "Hi! I need a website for my bakery. Should look modern and clean, and customers should be able to order online. I need it live before my shop's anniversary sale. Budget is around 20k."
+  ],
+  "hinglish": false,
+  "confirmed": [
+   {
+    "text": "A website for a bakery",
+    "quote": "website for my bakery",
+    "covers": [
+     "goal"
+    ],
+    "partial": [],
+    "done_when": "The bakery website is live",
+    "polarity": "include",
+    "source": [
+     "ai",
+     "rules"
+    ],
+    "kind": "confirmed",
+    "evidence": {
+     "message": 0,
+     "start": 13,
+     "end": 34,
+     "s_start": 3,
+     "s_end": 35
+    },
+    "sentence": "I need a website for my bakery.",
+    "id": "c1"
+   },
+   {
+    "text": "Modern and clean look",
+    "quote": "modern and clean",
+    "covers": [
+     "design"
+    ],
+    "partial": [],
+    "done_when": "The client approves the design as modern and clean",
+    "polarity": "include",
+    "source": [
+     "ai",
+     "rules"
+    ],
+    "kind": "confirmed",
+    "evidence": {
+     "message": 0,
+     "start": 48,
+     "end": 64,
+     "s_start": 35,
+     "s_end": 111
+    },
+    "sentence": "Should look modern and clean, and customers should be able to order online.",
+    "id": "c2"
+   },
+   {
+    "text": "Customers can order online",
+    "quote": "order online",
+    "covers": [
+     "features"
+    ],
+    "partial": [],
+    "done_when": "A customer can place an order on the site",
+    "polarity": "include",
+    "source": [
+     "ai",
+     "rules"
+    ],
+    "kind": "confirmed",
+    "evidence": {
+     "message": 0,
+     "start": 98,
+     "end": 110,
+     "s_start": 35,
+     "s_end": 111
+    },
+    "sentence": "Should look modern and clean, and customers should be able to order online.",
+    "id": "c3"
+   },
+   {
+    "text": "Live before an event (no date given)",
+    "quote": "before my shop's anniversary sale",
+    "evidence": {
+     "message": 0,
+     "start": 127,
+     "end": 160,
+     "s_start": 111,
+     "s_end": 161
+    },
+    "sentence": "I need it live before my shop's anniversary sale.",
+    "covers": [],
+    "partial": [],
+    "done_when": "",
+    "polarity": "include",
+    "source": [
+     "ai",
+     "rules"
+    ],
+    "kind": "confirmed",
+    "entity": "deadline",
+    "id": "c4"
+   },
+   {
+    "text": "Budget of about 20,000 (currency not stated)",
+    "quote": "Budget is around 20k",
+    "evidence": {
+     "message": 0,
+     "start": 162,
+     "end": 182,
+     "s_start": 161,
+     "s_end": 183
+    },
+    "sentence": "Budget is around 20k.",
+    "covers": [],
+    "partial": [],
+    "done_when": "The work is delivered within the agreed budget",
+    "polarity": "include",
+    "source": [
+     "ai",
+     "rules"
+    ],
+    "kind": "confirmed",
+    "entity": "budget",
+    "value": {
+     "amount": 20000.0,
+     "currency": null,
+     "approx": true
+    },
+    "id": "c5"
+   }
+  ],
+  "excluded": [],
+  "assumed": [
+   {
+    "text": "The site should work well on mobile phones",
+    "quote": "",
+    "evidence": null,
+    "kind": "guess",
+    "source": [
+     "ai"
+    ],
+    "reason": "Common for this kind of project",
+    "covers": [],
+    "partial": [],
+    "for": "devices",
+    "id": "a_bc234802",
+    "decision": null
+   },
+   {
+    "text": "Website text is in English",
+    "quote": "",
+    "evidence": null,
+    "kind": "guess",
+    "source": [
+     "ai"
+    ],
+    "reason": "Common for this kind of project",
+    "covers": [],
+    "partial": [],
+    "for": "language",
+    "id": "a_adf7a37a",
+    "decision": null
+   },
+   {
+    "text": "A product menu with prices is shown",
+    "quote": "",
+    "evidence": null,
+    "kind": "guess",
+    "source": [
+     "ai"
+    ],
+    "reason": "Common for this kind of project",
+    "covers": [],
+    "partial": [],
+    "id": "a_7e00bcb5",
+    "decision": null
+   }
+  ],
+  "missing": [
+   {
+    "id": "payments",
+    "label": "How customers pay",
+    "priority": 10,
+    "status": "missing",
+    "impacts": [
+     "cost",
+     "timeline",
+     "scope"
+    ],
+    "why": "Payment set-up adds fees, testing and approvals. Guessing wrong means rebuilding checkout.",
+    "question": "Do customers need to pay online? If yes, which methods (UPI, cards, cash on delivery)?",
+    "question_hi": "Kya customers ko online payment karna hoga? Agar haan, to kaunsa tareeka (UPI, card, cash on delivery)?",
+    "note": "",
+    "quote": ""
+   },
+   {
+    "id": "deadline",
+    "label": "Exact launch date",
+    "priority": 9,
+    "status": "partial",
+    "impacts": [
+     "timeline"
+    ],
+    "why": "A fixed date decides what fits. “Before the sale” could mean this week or next month.",
+    "question": "You said “before my shop's anniversary sale”. What exact date is that?",
+    "question_hi": "Aapne kaha “before my shop's anniversary sale”. Exact date kya hai?",
+    "note": "Tied to an event, but no date given",
+    "quote": "before my shop's anniversary sale"
+   },
+   {
+    "id": "budget",
+    "label": "Budget, currency and what it covers",
+    "priority": 9,
+    "status": "partial",
+    "impacts": [
+     "cost"
+    ],
+    "why": "The currency and what the budget covers (domain, hosting, revisions) decide whether a quote is even possible.",
+    "question": "You mentioned “Budget is around 20k”. Is that in rupees (or another currency), and does it include domain and hosting?",
+    "question_hi": "Aapne “Budget is around 20k” kaha. Kya ye rupees mein hai, aur kya usme domain aur hosting included hai?",
+    "note": "Amount given, currency not stated",
+    "quote": "Budget is around 20k"
+   },
+   {
+    "id": "pages",
+    "label": "Pages needed",
+    "priority": 8,
+    "status": "missing",
+    "impacts": [
+     "scope",
+     "cost"
+    ],
+    "why": "Every extra page is design, content and testing time.",
+    "question": "Which pages do you need (for example Home, Menu or Products, About, Contact)?",
+    "question_hi": "Kaun kaun se pages chahiye (jaise Home, Menu/Products, About, Contact)?",
+    "note": "",
+    "quote": ""
+   },
+   {
+    "id": "fulfilment",
+    "label": "Delivery or pickup of orders",
+    "priority": 7,
+    "status": "missing",
+    "impacts": [
+     "scope",
+     "cost"
+    ],
+    "why": "Delivery needs address forms, charges and tracking. Pickup needs time slots.",
+    "question": "If you sell items, is it pickup, delivery, or both? If you do not sell, just say so.",
+    "question_hi": "Agar aap kuch bechte hain, to pickup hoga, delivery hogi, ya dono? Agar nahi bechte, to bas bata dijiye.",
+    "note": "",
+    "quote": ""
+   },
+   {
+    "id": "content",
+    "label": "Who supplies text, photos and logo",
+    "priority": 7,
+    "status": "missing",
+    "impacts": [
+     "timeline",
+     "cost"
+    ],
+    "why": "Late text and photos are the most common reason a launch slips.",
+    "question": "Do you already have your text, photos and logo ready? If not, who will make them?",
+    "question_hi": "Kya aapke paas text, photos aur logo ready hain? Agar nahi, to kaun banayega?",
+    "note": "",
+    "quote": ""
+   },
+   {
+    "id": "approval",
+    "label": "What you check before approving",
+    "priority": 6,
+    "status": "missing",
+    "impacts": [
+     "timeline"
+    ],
+    "why": "Unclear approval rules cause endless revision rounds.",
+    "question": "What will you check before you say the work is finished?",
+    "question_hi": "Kaam ko 'final' kehne se pehle aap kya check karenge?",
+    "note": "",
+    "quote": ""
+   },
+   {
+    "id": "hosting",
+    "label": "Domain and hosting",
+    "priority": 5,
+    "status": "missing",
+    "impacts": [
+     "cost",
+     "timeline"
+    ],
+    "why": "Someone has to buy and connect the domain and hosting before launch.",
+    "question": "Do you already own a domain name or hosting?",
+    "question_hi": "Kya aapke paas pehle se domain name ya hosting hai?",
+    "note": "",
+    "quote": ""
+   },
+   {
+    "id": "maintenance",
+    "label": "Who updates the site later",
+    "priority": 5,
+    "status": "missing",
+    "impacts": [
+     "scope",
+     "cost"
+    ],
+    "why": "If the client edits content later, the site needs an easy admin area.",
+    "question": "Who will update the content after launch?",
+    "question_hi": "Launch ke baad content kaun update karega?",
+    "note": "",
+    "quote": ""
+   }
+  ],
+  "questions": [
+   "Do customers need to pay online? If yes, which methods (UPI, cards, cash on delivery)?",
+   "You said “before my shop's anniversary sale”. What exact date is that?",
+   "You mentioned “Budget is around 20k”. Is that in rupees (or another currency), and does it include domain and hosting?",
+   "Which pages do you need (for example Home, Menu or Products, About, Contact)?",
+   "If you sell items, is it pickup, delivery, or both? If you do not sell, just say so.",
+   "Do you already have your text, photos and logo ready? If not, who will make them?",
+   "What will you check before you say the work is finished?",
+   "Do you already own a domain name or hosting?",
+   "Who will update the content after launch?"
+  ],
+  "conflicts": [],
+  "coverage": {
+   "goal": "answered",
+   "payments": "missing",
+   "deadline": "partial",
+   "budget": "partial",
+   "pages": "missing",
+   "features": "answered",
+   "fulfilment": "missing",
+   "content": "missing",
+   "approval": "missing",
+   "hosting": "missing",
+   "maintenance": "missing",
+   "language": "assumed",
+   "devices": "assumed",
+   "design": "answered"
+  },
+  "readiness": {
+   "score": 38,
+   "band": "not_ready",
+   "label": "Don’t quote yet",
+   "reasons": [
+    "3 high-impact detail(s) not settled: how customers pay, exact launch date, budget, currency and what it covers"
+   ],
+   "blockers": [
+    "payments",
+    "deadline",
+    "budget"
+   ]
+  },
+  "done": [
+   {
+    "text": "The bakery website is live",
+    "from": "client",
+    "ref": "website for my bakery"
+   },
+   {
+    "text": "The client approves the design as modern and clean",
+    "from": "client",
+    "ref": "modern and clean"
+   },
+   {
+    "text": "A customer can place an order on the site",
+    "from": "client",
+    "ref": "order online"
+   },
+   {
+    "text": "Delivered as agreed: Live before an event (no date given)",
+    "from": "client",
+    "ref": "before my shop's anniversary sale"
+   },
+   {
+    "text": "The work is delivered within the agreed budget",
+    "from": "client",
+    "ref": "Budget is around 20k"
+   },
+   {
+    "text": "Every agreed page opens and shows the correct content",
+    "from": "standard",
+    "ref": "Pages needed"
+   },
+   {
+    "text": "The client has checked the site and approved it in writing",
+    "from": "standard",
+    "ref": "What you check before approving"
+   },
+   {
+    "text": "The site is live on the agreed web address",
+    "from": "standard",
+    "ref": "Domain and hosting"
+   },
+   {
+    "text": "The person updating the site has been shown how",
+    "from": "standard",
+    "ref": "Who updates the site later"
+   }
+  ],
+  "audit": {
+   "mode": "ai+rules",
+   "ai_note": "",
+   "proposed": 5,
+   "verified": 5,
+   "blocked": [],
+   "agreed": 3,
+   "rule_found": 5,
+   "injection": false,
+   "guesses": 3
+  },
+  "sources": [
+   "typed"
+  ]
+ },
+ "estimate": {
+  "currency": "INR",
+  "rate": 600,
+  "buffer": 15,
+  "hours_per_day": 5,
+  "disclaimer": "Indicative effort model with placeholder numbers. Replace the hours and the rate with your own.",
+  "formula": "cost = hours × 600 × (1 + 15%)",
+  "items": [
+   {
+    "key": "base",
+    "name": "Design, responsive layout and launch",
+    "tier": "base",
+    "weight": 100,
+    "hours": [
+     10,
+     14,
+     22
+    ],
+    "cost": [
+     6900,
+     9660,
+     15180
+    ],
+    "evidence": []
+   },
+   {
+    "key": "ordering",
+    "name": "Online ordering (cart and checkout)",
+    "tier": "core",
+    "weight": 14,
+    "hours": [
+     16,
+     24,
+     36
+    ],
+    "cost": [
+     11040,
+     16560,
+     24840
+    ],
+    "evidence": [
+     {
+      "quote": "order online",
+      "message": 0,
+      "start": 98,
+      "end": 110,
+      "id": "c3"
+     }
+    ],
+    "purpose": false
+   }
+  ],
+  "unpriced": [],
+  "saved": [],
+  "budget": {
+   "amount": 20000.0,
+   "currency": "INR",
+   "usable": true,
+   "quote": "Budget is around 20k",
+   "note": "The client did not name a currency, so this assumes INR.",
+   "assumed_currency": true
+  },
+  "packages": [
+   {
+    "id": "essentials",
+    "label": "Essentials",
+    "why": "The main purpose first, then the most valuable extras that fit the client's budget.",
+    "items": [
+     "base"
+    ],
+    "hours": [
+     10,
+     14,
+     22
+    ],
+    "cost": [
+     6900,
+     9660,
+     15180
+    ],
+    "days": 3,
+    "fit": "fits",
+    "gap": 0
+   },
+   {
+    "id": "recommended",
+    "label": "Recommended",
+    "why": "Everything the client asked for.",
+    "items": [
+     "base",
+     "ordering"
+    ],
+    "hours": [
+     26,
+     38,
+     58
+    ],
+    "cost": [
+     17940,
+     26220,
+     40020
+    ],
+    "days": 8,
+    "fit": "tight",
+    "gap": 6220.0
+   }
+  ]
+ },
+ "agent": {
+  "agenda": [
+   {
+    "id": "read",
+    "title": "Read 1 message(s)",
+    "status": "done",
+    "detail": "Reader: AI plus rule engine.",
+    "tab": null
+   },
+   {
+    "id": "prove",
+    "title": "Proved every claim against the client's words",
+    "status": "done",
+    "detail": "5 of 5 AI claims proved, 0 blocked.",
+    "tab": "proof"
+   },
+   {
+    "id": "ask",
+    "title": "Send the client 9 question(s)",
+    "status": "you",
+    "detail": "A message is drafted in English and Hinglish.",
+    "tab": "ask"
+   },
+   {
+    "id": "estimate",
+    "title": "Priced 2 lines into 2 package(s)",
+    "status": "done",
+    "detail": "Essentials ₹9,660 fits the budget.",
+    "tab": "estimate"
+   },
+   {
+    "id": "package",
+    "title": "Waiting for the client to choose a package",
+    "status": "client",
+    "detail": "",
+    "tab": "estimate"
+   },
+   {
+    "id": "sign",
+    "title": "Waiting for the client to approve",
+    "status": "client",
+    "detail": "They have not opened their link yet.",
+    "tab": "ask"
+   }
+  ],
+  "trace": [
+   {
+    "n": 1,
+    "at": "2026-12-16T05:41:28+00:00",
+    "by": "agent",
+    "tool": "ingest",
+    "ok": true,
+    "ms": 0,
+    "version": 1,
+    "summary": {
+     "messages": 1,
+     "chars": 183,
+     "sources": {
+      "typed": 1
+     }
+    },
+    "prev": "",
+    "hash": "885d28e2bfd1bab589c87a9baf7842d1329e2087755d133cc7ebf747280c7693"
+   },
+   {
+    "n": 2,
+    "at": "2026-12-16T05:41:28+00:00",
+    "by": "agent",
+    "tool": "ai_extract",
+    "ok": true,
+    "ms": 2412,
+    "version": 1,
+    "summary": {
+     "mode": "ai+rules",
+     "source": "live",
+     "proposed": 5,
+     "note": ""
+    },
+    "prev": "885d28e2bfd1bab589c87a9baf7842d1329e2087755d133cc7ebf747280c7693",
+    "hash": "b68d63c25e7811dcfce18fef259bf7ceaafad6e78c78c4f42637a19e09a93b36"
+   },
+   {
+    "n": 3,
+    "at": "2026-12-16T05:41:28+00:00",
+    "by": "agent",
+    "tool": "verify_claims",
+    "ok": true,
+    "ms": 0,
+    "version": 1,
+    "summary": {
+     "proposed": 5,
+     "verified": 5,
+     "blocked": {}
+    },
+    "prev": "b68d63c25e7811dcfce18fef259bf7ceaafad6e78c78c4f42637a19e09a93b36",
+    "hash": "941720fa203a01d01df98030e97aba3575c92f29ab4736d4f3f7735507f94bfb"
+   },
+   {
+    "n": 4,
+    "at": "2026-12-16T05:41:28+00:00",
+    "by": "agent",
+    "tool": "rule_engine",
+    "ok": true,
+    "ms": 2,
+    "version": 1,
+    "summary": {
+     "found": 5,
+     "agreed_with_ai": 3
+    },
+    "prev": "941720fa203a01d01df98030e97aba3575c92f29ab4736d4f3f7735507f94bfb",
+    "hash": "873aff3ccdb4c5310ea55ab6e9b91a37dbb57887e66282de4e88e22f0a1320e9"
+   },
+   {
+    "n": 5,
+    "at": "2026-12-16T05:41:28+00:00",
+    "by": "agent",
+    "tool": "resolve_entities",
+    "ok": true,
+    "ms": 0,
+    "version": 1,
+    "summary": {
+     "budget": "partial",
+     "deadline": "partial",
+     "conflicts": 0
+    },
+    "prev": "873aff3ccdb4c5310ea55ab6e9b91a37dbb57887e66282de4e88e22f0a1320e9",
+    "hash": "e6e1c3cc22f22b7d13f90fc03ab57d7f768855177732b8d49310501f44617754"
+   },
+   {
+    "n": 6,
+    "at": "2026-12-16T05:41:28+00:00",
+    "by": "agent",
+    "tool": "coverage",
+    "ok": true,
+    "ms": 0,
+    "version": 1,
+    "summary": {
+     "answered": 3,
+     "assumed": 2,
+     "partial": 2,
+     "missing": 7
+    },
+    "prev": "e6e1c3cc22f22b7d13f90fc03ab57d7f768855177732b8d49310501f44617754",
+    "hash": "8018f1af959b5d69e1c2f97914f0140b05be4bfd2261717e0bf1868bb7f32933"
+   },
+   {
+    "n": 7,
+    "at": "2026-12-16T05:41:28+00:00",
+    "by": "agent",
+    "tool": "readiness",
+    "ok": true,
+    "ms": 0,
+    "version": 1,
+    "summary": {
+     "score": 38,
+     "band": "not_ready"
+    },
+    "prev": "8018f1af959b5d69e1c2f97914f0140b05be4bfd2261717e0bf1868bb7f32933",
+    "hash": "0ce0dde4208e7121eac67af574c14ce5facf32c50316cdcfd0117e1b15e956b3"
+   },
+   {
+    "n": 8,
+    "at": "2026-12-16T05:41:28+00:00",
+    "by": "agent",
+    "tool": "draft_questions",
+    "ok": true,
+    "ms": 0,
+    "version": 1,
+    "summary": {
+     "count": 9,
+     "languages": "en,hi"
+    },
+    "prev": "0ce0dde4208e7121eac67af574c14ce5facf32c50316cdcfd0117e1b15e956b3",
+    "hash": "bedd3c10cad5a175981eb231595d531c1b5e98c1fb73c9f6ec919745378ddf54"
+   },
+   {
+    "n": 9,
+    "at": "2026-12-16T05:41:28+00:00",
+    "by": "agent",
+    "tool": "estimate",
+    "ok": true,
+    "ms": 0,
+    "version": 1,
+    "summary": {
+     "lines": 2,
+     "packages": 2,
+     "essentials_fit": "fits",
+     "unpriced": 0
+    },
+    "prev": "bedd3c10cad5a175981eb231595d531c1b5e98c1fb73c9f6ec919745378ddf54",
+    "hash": "b71d03c359b45c42796f3f2747d02da2153ba11c944351daaa2cf7a52a4efbbb"
+   },
+   {
+    "n": 10,
+    "at": "2026-12-16T05:41:28+00:00",
+    "by": "developer",
+    "tool": "estimate_settings",
+    "ok": true,
+    "ms": 0,
+    "version": 1,
+    "summary": {
+     "published": true
+    },
+    "prev": "b71d03c359b45c42796f3f2747d02da2153ba11c944351daaa2cf7a52a4efbbb",
+    "hash": "0fbc081ade0eaef584837d08ab77f9705770a08ed491178041da3e534e44e5d7"
+   }
+  ],
+  "trace_total": 10,
+  "trace_ok": true,
+  "engine": "scopeline-3.0"
+ },
+ "diff": null,
+ "tokens": {
+  "edit": "7fJOC9Fx.HJbPJgRITn-mhOAP",
+  "client": "7fJOC9Fx.HKtgkkpQ9XS-HH4B",
+  "view": "7fJOC9Fx.pYe_HWKLx9ICacQ-"
+ },
+ "events": [
+  {
+   "at": "2026-12-16T05:41:28+00:00",
+   "type": "created",
+   "by": "developer",
+   "detail": "Brief created from the client's message"
+  },
+  {
+   "at": "2026-12-16T05:41:28+00:00",
+   "type": "estimate",
+   "by": "developer",
+   "detail": "Packages published to the client"
+  }
+ ],
+ "versions": [
+  {
+   "n": 1,
+   "at": "2026-12-16T05:41:28+00:00",
+   "messages": 1,
+   "score": 38,
+   "label": "Don’t quote yet",
+   "sealed": null
+  }
+ ]
+}

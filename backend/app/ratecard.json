@@ -1,0 +1,29 @@
+{
+  "currency": "INR",
+  "hourly_rate": 600,
+  "buffer_percent": 15,
+  "hours_per_day": 5,
+  "disclaimer": "Indicative effort model with placeholder numbers. Replace the hours and the rate with your own.",
+  "base": {
+    "website": {"name": "Design, responsive layout and launch", "hours": [10, 14, 22], "weight": 100},
+    "webapp": {"name": "App shell, database and launch", "hours": [16, 24, 36], "weight": 100}
+  },
+  "per_page": {"name": "Page", "hours": [3, 4, 6], "weight": 9},
+  "work": [
+    {"key": "payments", "name": "Online payments", "rules": ["pay_upi", "pay_gateway", "pay_card", "pay_cod", "pay_online"], "hours": [8, 12, 20], "weight": 12},
+    {"key": "ordering", "name": "Online ordering (cart and checkout)", "rules": ["order_online"], "hours": [16, 24, 36], "weight": 14},
+    {"key": "booking", "name": "Booking flow", "rules": ["booking"], "hours": [14, 20, 32], "weight": 14},
+    {"key": "enquiry", "name": "Enquiry form", "rules": ["enquiry"], "hours": [2, 3, 5], "weight": 8},
+    {"key": "registration", "name": "Registration form", "rules": ["registration"], "hours": [4, 6, 10], "weight": 9},
+    {"key": "whatsapp", "name": "WhatsApp link or ordering", "rules": ["whatsapp"], "hours": [1, 2, 3], "weight": 8},
+    {"key": "login", "name": "Sign-in and accounts", "rules": ["login", "login_method"], "hours": [8, 12, 20], "weight": 12},
+    {"key": "dashboard", "name": "Dashboard and reports", "rules": ["dashboard"], "hours": [12, 20, 32], "weight": 10},
+    {"key": "gallery", "name": "Photo gallery", "rules": ["gallery"], "hours": [3, 5, 8], "weight": 5},
+    {"key": "blog", "name": "Blog", "rules": ["blog"], "hours": [6, 10, 16], "weight": 5},
+    {"key": "reviews", "name": "Reviews or testimonials", "rules": ["reviews"], "hours": [3, 5, 8], "weight": 4},
+    {"key": "newsletter", "name": "Newsletter sign-up", "rules": ["newsletter"], "hours": [2, 3, 5], "weight": 3},
+    {"key": "reminders", "name": "Reminders and notifications", "rules": ["reminders"], "hours": [6, 10, 16], "weight": 7},
+    {"key": "language", "name": "Second language", "rules": ["language"], "hours": [6, 10, 16], "weight": 6},
+    {"key": "integration", "name": "Connect another tool", "rules": ["integrations"], "hours": [6, 10, 18], "weight": 7}
+  ]
+}

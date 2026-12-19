@@ -1,0 +1,14 @@
+{
+ "verdict": "assumed",
+ "kind": "negation",
+ "reason": "There is a “no/not” next to these words. Check the client did not mean the opposite",
+ "evidence": {
+  "message": 0,
+  "start": 14,
+  "end": 29,
+  "s_start": 0,
+  "s_end": 30
+ },
+ "quote_found": "online payments",
+ "sentence": "We don't need online payments."
+}

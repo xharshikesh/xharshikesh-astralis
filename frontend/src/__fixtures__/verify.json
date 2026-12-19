@@ -1,0 +1,16 @@
+{
+ "found": true,
+ "intact": true,
+ "signed_by": "Meera Shah",
+ "signed_at": "2026-12-16T05:41:28+00:00",
+ "version": 1,
+ "previous": "",
+ "in_scope": 9,
+ "not_agreed": 8,
+ "package": "Recommended",
+ "changed_since": true,
+ "agent_log_intact": true,
+ "agent_log_events": 20,
+ "canonical_text": "{\"agent_log_head\":\"7caec954be05f0f819039de010cd99ea95488446f4b83bb10d29fb1d5e9432ca\",\"definition_of_done\":[\"The bakery website is live\",\"The client approves the design as modern and clean\",\"A customer can place an order on the site\",\"Delivered as agreed: Live before an event (no date given)\",\"The work is delivered within the agreed budget\",\"Delivered as agreed. How customers pay: UPI only\",\"Works as assumed: The site should work well on mobile phones\",\"Works as assumed: Website text is in English\",\"Works as assumed: A product menu with prices is shown\",\"Every agreed page opens and shows the correct content\",\"The client has checked the site and approved it in writing\",\"The site is live on the agreed web address\",\"The person updating the site has been shown how\"],\"in_scope\":[{\"quote\":\"website for my bakery\",\"text\":\"A website for a bakery\"},{\"quote\":\"modern and clean\",\"text\":\"Modern and clean look\"},{\"quote\":\"order online\",\"text\":\"Customers can order online\"},{\"quote\":\"before my shop's anniversary sale\",\"text\":\"Live before an event (no date given)\"},{\"quote\":\"Budget is around 20k\",\"text\":\"Budget of about 20,000 (currency not stated)\"},{\"quote\":\"UPI only\",\"text\":\"How customers pay: UPI only\"},{\"quote\":\"\",\"text\":\"The site should work well on mobile phones\"},{\"quote\":\"\",\"text\":\"Website text is in English\"},{\"quote\":\"\",\"text\":\"A product menu with prices is shown\"}],\"message_sources\":[\"typed\"],\"messages\":[\"Hi! I need a website for my bakery. Should look modern and clean, and customers should be able to order online. I need it live before my shop's anniversary sale. Budget is around 20k.\"],\"not_agreed\":{\"open_questions\":[\"Exact launch date\",\"Budget, currency and what it covers\",\"Pages needed\",\"Delivery or pickup of orders\",\"Who supplies text, photos and logo\",\"What you check before approving\",\"Domain and hosting\",\"Who updates the site later\"],\"unapproved_assumptions\":[]},\"out_of_scope\":[],\"package\":{\"at\":\"2026-12-16T05:41:28+00:00\",\"cost\":[17940,26220,40020],\"currency\":\"INR\",\"days\":8,\"id\":\"recommended\",\"items\":[\"Design, responsive layout and launch\",\"Online ordering (cart and checkout)\"],\"label\":\"Recommended\"},\"project_id\":\"7fJOC9Fx\",\"project_type\":\"website\"}",
+ "project_type": "website"
+}

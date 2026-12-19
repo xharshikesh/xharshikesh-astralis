@@ -1,0 +1,699 @@
+{
+ "engine": "scopeline-3.0",
+ "project_id": "7fJOC9Fx",
+ "project_type": "website",
+ "created_at": "2026-12-16T05:41:28+00:00",
+ "versions": [
+  {
+   "n": 1,
+   "at": "2026-12-16T05:41:28+00:00",
+   "messages": [
+    "Hi! I need a website for my bakery. Should look modern and clean, and customers should be able to order online. I need it live before my shop's anniversary sale. Budget is around 20k."
+   ],
+   "sources": [
+    "typed"
+   ],
+   "extraction": {
+    "requirements": [
+     {
+      "text": "A website for a bakery",
+      "quote": "website for my bakery",
+      "covers": [
+       "goal"
+      ],
+      "partial": [],
+      "done_when": "The bakery website is live",
+      "polarity": "include"
+     },
+     {
+      "text": "Modern and clean look",
+      "quote": "modern and clean",
+      "covers": [
+       "design"
+      ],
+      "partial": [],
+      "done_when": "The client approves the design as modern and clean",
+      "polarity": "include"
+     },
+     {
+      "text": "Customers can order online",
+      "quote": "order online",
+      "covers": [
+       "features"
+      ],
+      "partial": [],
+      "done_when": "A customer can place an order on the site",
+      "polarity": "include"
+     },
+     {
+      "text": "Live before the anniversary sale (no date given)",
+      "quote": "before my shop's anniversary sale",
+      "covers": [],
+      "partial": [],
+      "done_when": "The site is live before the sale starts",
+      "polarity": "include"
+     },
+     {
+      "text": "Budget around 20k (currency not stated)",
+      "quote": "Budget is around 20k",
+      "covers": [],
+      "partial": [],
+      "done_when": "The work is delivered within the agreed budget",
+      "polarity": "include"
+     }
+    ],
+    "assumptions": [
+     {
+      "text": "The site should work well on mobile phones"
+     },
+     {
+      "text": "Website text is in English"
+     },
+     {
+      "text": "A product menu with prices is shown"
+     }
+    ]
+   },
+   "ai_used": true,
+   "ai_note": "",
+   "mode": null,
+   "answers": {
+    "payments": {
+     "text": "UPI only",
+     "by": "client",
+     "at": "2026-12-16T05:41:28+00:00"
+    }
+   },
+   "decisions": {
+    "a_bc234802": {
+     "state": "approved",
+     "by": "client",
+     "at": "2026-12-16T05:41:28+00:00",
+     "comment": ""
+    },
+    "a_adf7a37a": {
+     "state": "approved",
+     "by": "client",
+     "at": "2026-12-16T05:41:28+00:00",
+     "comment": ""
+    },
+    "a_7e00bcb5": {
+     "state": "approved",
+     "by": "client",
+     "at": "2026-12-16T05:41:28+00:00",
+     "comment": ""
+    }
+   },
+   "est": {},
+   "published": true,
+   "package_choice": {
+    "id": "recommended",
+    "label": "Recommended",
+    "items": [
+     "Design, responsive layout and launch",
+     "Online ordering (cart and checkout)"
+    ],
+    "cost": [
+     17940,
+     26220,
+     40020
+    ],
+    "days": 8,
+    "currency": "INR",
+    "at": "2026-12-16T05:41:28+00:00"
+   },
+   "sealed": {
+    "name": "Meera Shah",
+    "at": "2026-12-16T05:41:28+00:00",
+    "version": 1,
+    "fingerprint": "cf2b104f4bfe5dee24dffdacfc68136c4ca231d50027c76d7f9d052c064c7ece",
+    "previous": "",
+    "in_scope": 9,
+    "trace_head": "7caec954be05f0f819039de010cd99ea95488446f4b83bb10d29fb1d5e9432ca",
+    "trace_len": 20,
+    "package": "Recommended",
+    "not_agreed": 8
+   }
+  },
+  {
+   "n": 2,
+   "at": "2026-12-16T05:41:28+00:00",
+   "messages": [
+    "Hi! I need a website for my bakery. Should look modern and clean, and customers should be able to order online. I need it live before my shop's anniversary sale. Budget is around 20k.",
+    "I also want a blog. Budget is now 30000 rupees."
+   ],
+   "sources": [
+    "typed",
+    "typed"
+   ],
+   "extraction": {
+    "requirements": [
+     {
+      "text": "A blog",
+      "quote": "I also want a blog",
+      "covers": [
+       "features"
+      ],
+      "partial": [],
+      "done_when": "",
+      "polarity": "include"
+     }
+    ],
+    "assumptions": []
+   },
+   "ai_used": true,
+   "ai_note": "",
+   "mode": null,
+   "answers": {
+    "payments": {
+     "text": "UPI only",
+     "by": "client",
+     "at": "2026-12-16T05:41:28+00:00"
+    }
+   },
+   "decisions": {
+    "a_bc234802": {
+     "state": "approved",
+     "by": "client",
+     "at": "2026-12-16T05:41:28+00:00",
+     "comment": ""
+    },
+    "a_adf7a37a": {
+     "state": "approved",
+     "by": "client",
+     "at": "2026-12-16T05:41:28+00:00",
+     "comment": ""
+    },
+    "a_7e00bcb5": {
+     "state": "approved",
+     "by": "client",
+     "at": "2026-12-16T05:41:28+00:00",
+     "comment": ""
+    }
+   },
+   "est": {},
+   "published": true,
+   "package_choice": null,
+   "sealed": null
+  }
+ ],
+ "signoffs": [
+  {
+   "name": "Meera Shah",
+   "at": "2026-12-16T05:41:28+00:00",
+   "version": 1,
+   "fingerprint": "cf2b104f4bfe5dee24dffdacfc68136c4ca231d50027c76d7f9d052c064c7ece",
+   "previous": "",
+   "in_scope": 9,
+   "trace_head": "7caec954be05f0f819039de010cd99ea95488446f4b83bb10d29fb1d5e9432ca",
+   "trace_len": 20,
+   "package": "Recommended",
+   "not_agreed": 8
+  }
+ ],
+ "trace": [
+  {
+   "n": 1,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "ingest",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "messages": 1,
+    "chars": 183,
+    "sources": {
+     "typed": 1
+    }
+   },
+   "prev": "",
+   "hash": "885d28e2bfd1bab589c87a9baf7842d1329e2087755d133cc7ebf747280c7693"
+  },
+  {
+   "n": 2,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "ai_extract",
+   "ok": true,
+   "ms": 2412,
+   "version": 1,
+   "summary": {
+    "mode": "ai+rules",
+    "source": "live",
+    "proposed": 5,
+    "note": ""
+   },
+   "prev": "885d28e2bfd1bab589c87a9baf7842d1329e2087755d133cc7ebf747280c7693",
+   "hash": "b68d63c25e7811dcfce18fef259bf7ceaafad6e78c78c4f42637a19e09a93b36"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "verify_claims",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "proposed": 5,
+    "verified": 5,
+    "blocked": {}
+   },
+   "prev": "b68d63c25e7811dcfce18fef259bf7ceaafad6e78c78c4f42637a19e09a93b36",
+   "hash": "941720fa203a01d01df98030e97aba3575c92f29ab4736d4f3f7735507f94bfb"
+  },
+  {
+   "n": 4,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "rule_engine",
+   "ok": true,
+   "ms": 2,
+   "version": 1,
+   "summary": {
+    "found": 5,
+    "agreed_with_ai": 3
+   },
+   "prev": "941720fa203a01d01df98030e97aba3575c92f29ab4736d4f3f7735507f94bfb",
+   "hash": "873aff3ccdb4c5310ea55ab6e9b91a37dbb57887e66282de4e88e22f0a1320e9"
+  },
+  {
+   "n": 5,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "resolve_entities",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "budget": "partial",
+    "deadline": "partial",
+    "conflicts": 0
+   },
+   "prev": "873aff3ccdb4c5310ea55ab6e9b91a37dbb57887e66282de4e88e22f0a1320e9",
+   "hash": "e6e1c3cc22f22b7d13f90fc03ab57d7f768855177732b8d49310501f44617754"
+  },
+  {
+   "n": 6,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "coverage",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "answered": 3,
+    "assumed": 2,
+    "partial": 2,
+    "missing": 7
+   },
+   "prev": "e6e1c3cc22f22b7d13f90fc03ab57d7f768855177732b8d49310501f44617754",
+   "hash": "8018f1af959b5d69e1c2f97914f0140b05be4bfd2261717e0bf1868bb7f32933"
+  },
+  {
+   "n": 7,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "readiness",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "score": 38,
+    "band": "not_ready"
+   },
+   "prev": "8018f1af959b5d69e1c2f97914f0140b05be4bfd2261717e0bf1868bb7f32933",
+   "hash": "0ce0dde4208e7121eac67af574c14ce5facf32c50316cdcfd0117e1b15e956b3"
+  },
+  {
+   "n": 8,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "draft_questions",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "count": 9,
+    "languages": "en,hi"
+   },
+   "prev": "0ce0dde4208e7121eac67af574c14ce5facf32c50316cdcfd0117e1b15e956b3",
+   "hash": "bedd3c10cad5a175981eb231595d531c1b5e98c1fb73c9f6ec919745378ddf54"
+  },
+  {
+   "n": 9,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "estimate",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "lines": 2,
+    "packages": 2,
+    "essentials_fit": "fits",
+    "unpriced": 0
+   },
+   "prev": "bedd3c10cad5a175981eb231595d531c1b5e98c1fb73c9f6ec919745378ddf54",
+   "hash": "b71d03c359b45c42796f3f2747d02da2153ba11c944351daaa2cf7a52a4efbbb"
+  },
+  {
+   "n": 10,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "developer",
+   "tool": "estimate_settings",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "published": true
+   },
+   "prev": "b71d03c359b45c42796f3f2747d02da2153ba11c944351daaa2cf7a52a4efbbb",
+   "hash": "0fbc081ade0eaef584837d08ab77f9705770a08ed491178041da3e534e44e5d7"
+  },
+  {
+   "n": 11,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "client",
+   "tool": "package_chosen",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "package": "recommended",
+    "likely": 26220
+   },
+   "prev": "0fbc081ade0eaef584837d08ab77f9705770a08ed491178041da3e534e44e5d7",
+   "hash": "57efa9150deb99f15f98a10b083107cb4c859ffc600829e8f0fa9904bfcfc33e"
+  },
+  {
+   "n": 12,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "client",
+   "tool": "answers_saved",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "count": 1,
+    "ids": [
+     "payments"
+    ]
+   },
+   "prev": "57efa9150deb99f15f98a10b083107cb4c859ffc600829e8f0fa9904bfcfc33e",
+   "hash": "4470881d1cacd0a143b0b0b52b306153bddbee31efa9019703a883091921400d"
+  },
+  {
+   "n": 13,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "ai_extract",
+   "ok": true,
+   "ms": 2412,
+   "version": 1,
+   "summary": {
+    "mode": "ai+rules",
+    "source": "live",
+    "proposed": 5,
+    "note": ""
+   },
+   "prev": "4470881d1cacd0a143b0b0b52b306153bddbee31efa9019703a883091921400d",
+   "hash": "f5eac6287c78a539893dc3fa40c20ff3cf62f8eaa56612dfa3f67abf1abef670"
+  },
+  {
+   "n": 14,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "verify_claims",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "proposed": 5,
+    "verified": 5,
+    "blocked": {}
+   },
+   "prev": "f5eac6287c78a539893dc3fa40c20ff3cf62f8eaa56612dfa3f67abf1abef670",
+   "hash": "7f291cc40206a240616139ab293f556eb62750c74d1cd93a605a8207c457fc66"
+  },
+  {
+   "n": 15,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "rule_engine",
+   "ok": true,
+   "ms": 1,
+   "version": 1,
+   "summary": {
+    "found": 5,
+    "agreed_with_ai": 3
+   },
+   "prev": "7f291cc40206a240616139ab293f556eb62750c74d1cd93a605a8207c457fc66",
+   "hash": "c80b5da442100d2fafb3fa54250aecac1ad19203bbea4268a517972722a051b0"
+  },
+  {
+   "n": 16,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "resolve_entities",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "budget": "partial",
+    "deadline": "partial",
+    "conflicts": 0
+   },
+   "prev": "c80b5da442100d2fafb3fa54250aecac1ad19203bbea4268a517972722a051b0",
+   "hash": "a0febb1cc3af4daf3f3725bde9dd3b49007264fc25c57c583e8323de3db87505"
+  },
+  {
+   "n": 17,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "coverage",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "answered": 4,
+    "assumed": 2,
+    "partial": 2,
+    "missing": 6
+   },
+   "prev": "a0febb1cc3af4daf3f3725bde9dd3b49007264fc25c57c583e8323de3db87505",
+   "hash": "05db2242f78df2a589989a8a302b29037642a6923d5791fcaf10a02c00161f3b"
+  },
+  {
+   "n": 18,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "readiness",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "score": 48,
+    "band": "rough"
+   },
+   "prev": "05db2242f78df2a589989a8a302b29037642a6923d5791fcaf10a02c00161f3b",
+   "hash": "5fd164bed67563f849d9d63ead1a21d26cf2c27d912447c1e05aa7e17a645846"
+  },
+  {
+   "n": 19,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "estimate",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "lines": 3,
+    "packages": 2,
+    "essentials_fit": "fits",
+    "unpriced": 0
+   },
+   "prev": "5fd164bed67563f849d9d63ead1a21d26cf2c27d912447c1e05aa7e17a645846",
+   "hash": "5e02eab89b9175cfe0e32c3d1fd8898fa7abd5c564943ccc883c633587bf9141"
+  },
+  {
+   "n": 20,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "client",
+   "tool": "assumptions_decided",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "approved": 3,
+    "rejected": 0,
+    "undecided": 0
+   },
+   "prev": "5e02eab89b9175cfe0e32c3d1fd8898fa7abd5c564943ccc883c633587bf9141",
+   "hash": "7caec954be05f0f819039de010cd99ea95488446f4b83bb10d29fb1d5e9432ca"
+  },
+  {
+   "n": 21,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "client",
+   "tool": "signed",
+   "ok": true,
+   "ms": 0,
+   "version": 1,
+   "summary": {
+    "fingerprint": "cf2b104f4bfe5dee",
+    "version": 1
+   },
+   "prev": "7caec954be05f0f819039de010cd99ea95488446f4b83bb10d29fb1d5e9432ca",
+   "hash": "f4a549268d8ff5b46923fcc47b7dd8da3f0e8dd2450848b11cd6f5a678c85bd8"
+  },
+  {
+   "n": 22,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "ingest",
+   "ok": true,
+   "ms": 0,
+   "version": 2,
+   "summary": {
+    "messages": 2,
+    "chars": 230,
+    "sources": {
+     "typed": 2
+    }
+   },
+   "prev": "f4a549268d8ff5b46923fcc47b7dd8da3f0e8dd2450848b11cd6f5a678c85bd8",
+   "hash": "a611b22d495ae042084daf02b8890b524781b14b4ab3cc92f4a3c47bcbb0b70c"
+  },
+  {
+   "n": 23,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "ai_extract",
+   "ok": true,
+   "ms": 0,
+   "version": 2,
+   "summary": {
+    "mode": "ai+rules",
+    "source": "none",
+    "proposed": 1,
+    "note": ""
+   },
+   "prev": "a611b22d495ae042084daf02b8890b524781b14b4ab3cc92f4a3c47bcbb0b70c",
+   "hash": "7c8fd228581fe048aafe59b1db6cdbdfdb9e844bfd7dacd9e109110a9dd3f16d"
+  },
+  {
+   "n": 24,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "verify_claims",
+   "ok": true,
+   "ms": 0,
+   "version": 2,
+   "summary": {
+    "proposed": 1,
+    "verified": 1,
+    "blocked": {}
+   },
+   "prev": "7c8fd228581fe048aafe59b1db6cdbdfdb9e844bfd7dacd9e109110a9dd3f16d",
+   "hash": "1341d26ee32ad0845a1e5894da5b4d6646ec71c1948fd2daf13fc542ea63e077"
+  },
+  {
+   "n": 25,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "rule_engine",
+   "ok": true,
+   "ms": 1,
+   "version": 2,
+   "summary": {
+    "found": 6,
+    "agreed_with_ai": 1
+   },
+   "prev": "1341d26ee32ad0845a1e5894da5b4d6646ec71c1948fd2daf13fc542ea63e077",
+   "hash": "ba9bb4cefbd1830fb1ce135c5eeeb440e845253f6aeeb28ed9d49e8f334b9d02"
+  },
+  {
+   "n": 26,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "resolve_entities",
+   "ok": true,
+   "ms": 0,
+   "version": 2,
+   "summary": {
+    "budget": "answered",
+    "deadline": "partial",
+    "conflicts": 1
+   },
+   "prev": "ba9bb4cefbd1830fb1ce135c5eeeb440e845253f6aeeb28ed9d49e8f334b9d02",
+   "hash": "6b89bddab0dd8f4e04130df797f4511d5992e45f9ab420ff34a993e0e46cc4d4"
+  },
+  {
+   "n": 27,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "coverage",
+   "ok": true,
+   "ms": 0,
+   "version": 2,
+   "summary": {
+    "answered": 6,
+    "assumed": 1,
+    "partial": 1,
+    "missing": 6
+   },
+   "prev": "6b89bddab0dd8f4e04130df797f4511d5992e45f9ab420ff34a993e0e46cc4d4",
+   "hash": "448528e8f283c290b4d3e3e3fa6a3aaf6ebaba12e99e577a252a66a7a4890814"
+  },
+  {
+   "n": 28,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "readiness",
+   "ok": true,
+   "ms": 0,
+   "version": 2,
+   "summary": {
+    "score": 55,
+    "band": "rough"
+   },
+   "prev": "448528e8f283c290b4d3e3e3fa6a3aaf6ebaba12e99e577a252a66a7a4890814",
+   "hash": "1b307b6f96cf49014d0bcc914a11b106a5d94538567a80a5f46ab9579edecffb"
+  },
+  {
+   "n": 29,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "draft_questions",
+   "ok": true,
+   "ms": 0,
+   "version": 2,
+   "summary": {
+    "count": 7,
+    "languages": "en,hi"
+   },
+   "prev": "1b307b6f96cf49014d0bcc914a11b106a5d94538567a80a5f46ab9579edecffb",
+   "hash": "bb5882a646491bae80e802a0c901f035e8a5467b355b6a57874c9a8e1c8547e0"
+  },
+  {
+   "n": 30,
+   "at": "2026-12-16T05:41:28+00:00",
+   "by": "agent",
+   "tool": "estimate",
+   "ok": true,
+   "ms": 0,
+   "version": 2,
+   "summary": {
+    "lines": 3,
+    "packages": 1,
+    "essentials_fit": "fits",
+    "unpriced": 0
+   },
+   "prev": "bb5882a646491bae80e802a0c901f035e8a5467b355b6a57874c9a8e1c8547e0",
+   "hash": "b12522f8fe9f181dd0a4e254e45bc86ba548bcc05a0d212b3dea2a9d7403c55a"
+  }
+ ],
+ "note": "The AI's raw answer is frozen inside each version, so the brief can be rebuilt exactly."
+}

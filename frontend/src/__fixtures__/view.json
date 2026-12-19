@@ -1,0 +1,439 @@
+{
+ "id": "7fJOC9Fx",
+ "role": "view",
+ "project_type": "website",
+ "version": 1,
+ "signed_current": false,
+ "signoff": null,
+ "signoffs": [],
+ "answers": {},
+ "timing": {
+  "ai_source": "live",
+  "ai_ms": 2412,
+  "first_paint_ms": 61,
+  "build_ms": 2
+ },
+ "refining": false,
+ "published": false,
+ "package_choice": null,
+ "engine": "scopeline-3.0",
+ "brief": {
+  "schema": 3,
+  "project_type": "website",
+  "title": "A website for a bakery",
+  "messages": [
+   "Hi! I need a website for my bakery. Should look modern and clean, and customers should be able to order online. I need it live before my shop's anniversary sale. Budget is around 20k."
+  ],
+  "hinglish": false,
+  "confirmed": [
+   {
+    "text": "A website for a bakery",
+    "quote": "website for my bakery",
+    "covers": [
+     "goal"
+    ],
+    "partial": [],
+    "done_when": "The bakery website is live",
+    "polarity": "include",
+    "source": [
+     "ai",
+     "rules"
+    ],
+    "kind": "confirmed",
+    "evidence": {
+     "message": 0,
+     "start": 13,
+     "end": 34,
+     "s_start": 3,
+     "s_end": 35
+    },
+    "sentence": "I need a website for my bakery.",
+    "id": "c1"
+   },
+   {
+    "text": "Modern and clean look",
+    "quote": "modern and clean",
+    "covers": [
+     "design"
+    ],
+    "partial": [],
+    "done_when": "The client approves the design as modern and clean",
+    "polarity": "include",
+    "source": [
+     "ai",
+     "rules"
+    ],
+    "kind": "confirmed",
+    "evidence": {
+     "message": 0,
+     "start": 48,
+     "end": 64,
+     "s_start": 35,
+     "s_end": 111
+    },
+    "sentence": "Should look modern and clean, and customers should be able to order online.",
+    "id": "c2"
+   },
+   {
+    "text": "Customers can order online",
+    "quote": "order online",
+    "covers": [
+     "features"
+    ],
+    "partial": [],
+    "done_when": "A customer can place an order on the site",
+    "polarity": "include",
+    "source": [
+     "ai",
+     "rules"
+    ],
+    "kind": "confirmed",
+    "evidence": {
+     "message": 0,
+     "start": 98,
+     "end": 110,
+     "s_start": 35,
+     "s_end": 111
+    },
+    "sentence": "Should look modern and clean, and customers should be able to order online.",
+    "id": "c3"
+   },
+   {
+    "text": "Live before an event (no date given)",
+    "quote": "before my shop's anniversary sale",
+    "evidence": {
+     "message": 0,
+     "start": 127,
+     "end": 160,
+     "s_start": 111,
+     "s_end": 161
+    },
+    "sentence": "I need it live before my shop's anniversary sale.",
+    "covers": [],
+    "partial": [],
+    "done_when": "",
+    "polarity": "include",
+    "source": [
+     "ai",
+     "rules"
+    ],
+    "kind": "confirmed",
+    "entity": "deadline",
+    "id": "c4"
+   },
+   {
+    "text": "Budget of about 20,000 (currency not stated)",
+    "quote": "Budget is around 20k",
+    "evidence": {
+     "message": 0,
+     "start": 162,
+     "end": 182,
+     "s_start": 161,
+     "s_end": 183
+    },
+    "sentence": "Budget is around 20k.",
+    "covers": [],
+    "partial": [],
+    "done_when": "The work is delivered within the agreed budget",
+    "polarity": "include",
+    "source": [
+     "ai",
+     "rules"
+    ],
+    "kind": "confirmed",
+    "entity": "budget",
+    "value": {
+     "amount": 20000.0,
+     "currency": null,
+     "approx": true
+    },
+    "id": "c5"
+   }
+  ],
+  "excluded": [],
+  "assumed": [
+   {
+    "text": "The site should work well on mobile phones",
+    "quote": "",
+    "evidence": null,
+    "kind": "guess",
+    "source": [
+     "ai"
+    ],
+    "reason": "Common for this kind of project",
+    "covers": [],
+    "partial": [],
+    "for": "devices",
+    "id": "a_bc234802",
+    "decision": null
+   },
+   {
+    "text": "Website text is in English",
+    "quote": "",
+    "evidence": null,
+    "kind": "guess",
+    "source": [
+     "ai"
+    ],
+    "reason": "Common for this kind of project",
+    "covers": [],
+    "partial": [],
+    "for": "language",
+    "id": "a_adf7a37a",
+    "decision": null
+   },
+   {
+    "text": "A product menu with prices is shown",
+    "quote": "",
+    "evidence": null,
+    "kind": "guess",
+    "source": [
+     "ai"
+    ],
+    "reason": "Common for this kind of project",
+    "covers": [],
+    "partial": [],
+    "id": "a_7e00bcb5",
+    "decision": null
+   }
+  ],
+  "missing": [
+   {
+    "id": "payments",
+    "label": "How customers pay",
+    "priority": 10,
+    "status": "missing",
+    "impacts": [
+     "cost",
+     "timeline",
+     "scope"
+    ],
+    "why": "Payment set-up adds fees, testing and approvals. Guessing wrong means rebuilding checkout.",
+    "question": "Do customers need to pay online? If yes, which methods (UPI, cards, cash on delivery)?",
+    "question_hi": "Kya customers ko online payment karna hoga? Agar haan, to kaunsa tareeka (UPI, card, cash on delivery)?",
+    "note": "",
+    "quote": ""
+   },
+   {
+    "id": "deadline",
+    "label": "Exact launch date",
+    "priority": 9,
+    "status": "partial",
+    "impacts": [
+     "timeline"
+    ],
+    "why": "A fixed date decides what fits. “Before the sale” could mean this week or next month.",
+    "question": "You said “before my shop's anniversary sale”. What exact date is that?",
+    "question_hi": "Aapne kaha “before my shop's anniversary sale”. Exact date kya hai?",
+    "note": "Tied to an event, but no date given",
+    "quote": "before my shop's anniversary sale"
+   },
+   {
+    "id": "budget",
+    "label": "Budget, currency and what it covers",
+    "priority": 9,
+    "status": "partial",
+    "impacts": [
+     "cost"
+    ],
+    "why": "The currency and what the budget covers (domain, hosting, revisions) decide whether a quote is even possible.",
+    "question": "You mentioned “Budget is around 20k”. Is that in rupees (or another currency), and does it include domain and hosting?",
+    "question_hi": "Aapne “Budget is around 20k” kaha. Kya ye rupees mein hai, aur kya usme domain aur hosting included hai?",
+    "note": "Amount given, currency not stated",
+    "quote": "Budget is around 20k"
+   },
+   {
+    "id": "pages",
+    "label": "Pages needed",
+    "priority": 8,
+    "status": "missing",
+    "impacts": [
+     "scope",
+     "cost"
+    ],
+    "why": "Every extra page is design, content and testing time.",
+    "question": "Which pages do you need (for example Home, Menu or Products, About, Contact)?",
+    "question_hi": "Kaun kaun se pages chahiye (jaise Home, Menu/Products, About, Contact)?",
+    "note": "",
+    "quote": ""
+   },
+   {
+    "id": "fulfilment",
+    "label": "Delivery or pickup of orders",
+    "priority": 7,
+    "status": "missing",
+    "impacts": [
+     "scope",
+     "cost"
+    ],
+    "why": "Delivery needs address forms, charges and tracking. Pickup needs time slots.",
+    "question": "If you sell items, is it pickup, delivery, or both? If you do not sell, just say so.",
+    "question_hi": "Agar aap kuch bechte hain, to pickup hoga, delivery hogi, ya dono? Agar nahi bechte, to bas bata dijiye.",
+    "note": "",
+    "quote": ""
+   },
+   {
+    "id": "content",
+    "label": "Who supplies text, photos and logo",
+    "priority": 7,
+    "status": "missing",
+    "impacts": [
+     "timeline",
+     "cost"
+    ],
+    "why": "Late text and photos are the most common reason a launch slips.",
+    "question": "Do you already have your text, photos and logo ready? If not, who will make them?",
+    "question_hi": "Kya aapke paas text, photos aur logo ready hain? Agar nahi, to kaun banayega?",
+    "note": "",
+    "quote": ""
+   },
+   {
+    "id": "approval",
+    "label": "What you check before approving",
+    "priority": 6,
+    "status": "missing",
+    "impacts": [
+     "timeline"
+    ],
+    "why": "Unclear approval rules cause endless revision rounds.",
+    "question": "What will you check before you say the work is finished?",
+    "question_hi": "Kaam ko 'final' kehne se pehle aap kya check karenge?",
+    "note": "",
+    "quote": ""
+   },
+   {
+    "id": "hosting",
+    "label": "Domain and hosting",
+    "priority": 5,
+    "status": "missing",
+    "impacts": [
+     "cost",
+     "timeline"
+    ],
+    "why": "Someone has to buy and connect the domain and hosting before launch.",
+    "question": "Do you already own a domain name or hosting?",
+    "question_hi": "Kya aapke paas pehle se domain name ya hosting hai?",
+    "note": "",
+    "quote": ""
+   },
+   {
+    "id": "maintenance",
+    "label": "Who updates the site later",
+    "priority": 5,
+    "status": "missing",
+    "impacts": [
+     "scope",
+     "cost"
+    ],
+    "why": "If the client edits content later, the site needs an easy admin area.",
+    "question": "Who will update the content after launch?",
+    "question_hi": "Launch ke baad content kaun update karega?",
+    "note": "",
+    "quote": ""
+   }
+  ],
+  "questions": [
+   "Do customers need to pay online? If yes, which methods (UPI, cards, cash on delivery)?",
+   "You said “before my shop's anniversary sale”. What exact date is that?",
+   "You mentioned “Budget is around 20k”. Is that in rupees (or another currency), and does it include domain and hosting?",
+   "Which pages do you need (for example Home, Menu or Products, About, Contact)?",
+   "If you sell items, is it pickup, delivery, or both? If you do not sell, just say so.",
+   "Do you already have your text, photos and logo ready? If not, who will make them?",
+   "What will you check before you say the work is finished?",
+   "Do you already own a domain name or hosting?",
+   "Who will update the content after launch?"
+  ],
+  "conflicts": [],
+  "coverage": {
+   "goal": "answered",
+   "payments": "missing",
+   "deadline": "partial",
+   "budget": "partial",
+   "pages": "missing",
+   "features": "answered",
+   "fulfilment": "missing",
+   "content": "missing",
+   "approval": "missing",
+   "hosting": "missing",
+   "maintenance": "missing",
+   "language": "assumed",
+   "devices": "assumed",
+   "design": "answered"
+  },
+  "readiness": {
+   "score": 38,
+   "band": "not_ready",
+   "label": "Don’t quote yet",
+   "reasons": [
+    "3 high-impact detail(s) not settled: how customers pay, exact launch date, budget, currency and what it covers"
+   ],
+   "blockers": [
+    "payments",
+    "deadline",
+    "budget"
+   ]
+  },
+  "done": [
+   {
+    "text": "The bakery website is live",
+    "from": "client",
+    "ref": "website for my bakery"
+   },
+   {
+    "text": "The client approves the design as modern and clean",
+    "from": "client",
+    "ref": "modern and clean"
+   },
+   {
+    "text": "A customer can place an order on the site",
+    "from": "client",
+    "ref": "order online"
+   },
+   {
+    "text": "Delivered as agreed: Live before an event (no date given)",
+    "from": "client",
+    "ref": "before my shop's anniversary sale"
+   },
+   {
+    "text": "The work is delivered within the agreed budget",
+    "from": "client",
+    "ref": "Budget is around 20k"
+   },
+   {
+    "text": "Every agreed page opens and shows the correct content",
+    "from": "standard",
+    "ref": "Pages needed"
+   },
+   {
+    "text": "The client has checked the site and approved it in writing",
+    "from": "standard",
+    "ref": "What you check before approving"
+   },
+   {
+    "text": "The site is live on the agreed web address",
+    "from": "standard",
+    "ref": "Domain and hosting"
+   },
+   {
+    "text": "The person updating the site has been shown how",
+    "from": "standard",
+    "ref": "Who updates the site later"
+   }
+  ],
+  "audit": {
+   "mode": "ai+rules",
+   "ai_note": "",
+   "proposed": 5,
+   "verified": 5,
+   "blocked": [],
+   "agreed": 3,
+   "rule_found": 5,
+   "injection": false,
+   "guesses": 3
+  },
+  "sources": [
+   "typed"
+  ]
+ },
+ "diff": null
+}

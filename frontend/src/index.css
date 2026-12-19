@@ -1,0 +1,258 @@
+@import "tailwindcss";
+@import "@fontsource-variable/bricolage-grotesque/index.css";
+@import "@fontsource-variable/literata/wght.css";
+@import "@fontsource-variable/literata/wght-italic.css";
+@import "@fontsource-variable/orbitron/index.css";
+@import "@fontsource-variable/outfit/index.css";
+@import "@fontsource-variable/jetbrains-mono/index.css";
+
+@theme {
+  --font-sans: "Outfit Variable", "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Literata Variable", Georgia, "Times New Roman", serif;
+  --color-ink: #0f3d3a;
+  --color-ink-soft: #4d6764;
+  --color-paper: #f3f4f2;
+  --color-surface: #ffffff;
+  --color-on-brand: #ffffff;
+  --font-display: "Outfit Variable", "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-line: #dde4e1;
+  --color-brand: #12302e;
+  --color-brand-deep: #0a2422;
+  --color-brand-soft: #e6f1ec;
+  --color-accent: #17a374;
+  --color-lime: #d7f23c;
+  --color-green-mark: #bdebd3;
+  --color-green-ink: #0f6b45;
+  --color-green-soft: #eaf7f0;
+  --color-amber-mark: #ffe49a;
+  --color-amber-ink: #7a4b00;
+  --color-amber-soft: #fff8e1;
+  --color-rose-mark: #ffcdd5;
+  --color-rose-ink: #a1163c;
+  --color-rose-soft: #fff0f2;
+  --color-slate-mark: #dde2ec;
+  --color-slate-ink: #3a4558;
+  --color-slate-soft: #eef1f6;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-paper text-ink font-sans antialiased; transition: background-color 0.4s ease, color 0.4s ease; font-variation-settings: "opsz" 14; }
+  :focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; border-radius: 4px; }
+  ::selection { background: var(--color-amber-mark); }
+}
+
+/* The highlighter pen: marks over the client's own words */
+.mark {
+  background-color: transparent;
+  color: inherit;
+  cursor: pointer;
+  padding: 0.05em 0.14em;
+  margin: 0 -0.14em;
+  border-radius: 0.28em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  background-image: linear-gradient(transparent 10%, var(--m) 10% 92%, transparent 92%);
+}
+.mark[data-tone="green"] { --m: var(--color-green-mark); }
+.mark[data-tone="amber"] { --m: var(--color-amber-mark); }
+.mark[data-tone="rose"]  { --m: var(--color-rose-mark); }
+.mark[data-tone="slate"] { --m: var(--color-slate-mark); text-decoration: line-through; text-decoration-color: rgb(58 69 88 / 0.55); }
+.mark[data-active="true"] { outline: 2px solid var(--color-ink); outline-offset: 2px; animation: ping-once 0.9s ease-out 1; }
+@keyframes ping-once {
+  0% { outline-offset: 10px; outline-color: transparent; }
+  40% { outline-offset: 2px; outline-color: var(--color-ink); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .mark[data-active="true"] { animation: none; }
+  * { transition-duration: 0.01ms !important; }
+}
+
+.quote { font-family: var(--font-serif); font-style: italic; line-height: 1.5; }
+.scroll-quiet { scrollbar-width: thin; scrollbar-color: var(--color-line) transparent; }
+
+.rise { animation: rise 0.35s ease-out both; }
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+}
+
+/* ====================================================================
+   THEMES. Components only use tokens, so a theme is a set of variables
+   plus a little motion. data-theme is set on <html> by theme.jsx.
+   ==================================================================== */
+
+#root, .app-layer { position: relative; z-index: 1; }
+.app-layer { min-height: 100vh; }
+h1, h2, .font-display { font-family: var(--font-display); }
+
+/* shared motion */
+.card-fx, .btn-fx { transition: transform 0.2s ease, box-shadow 0.25s ease, border-color 0.25s ease, background-color 0.25s ease, color 0.2s ease; }
+.btn-fx:active:not(:disabled) { transform: scale(0.97); }
+.theme-pop { animation: pop-in 0.18s ease-out both; transform-origin: bottom right; }
+@keyframes pop-in { from { opacity: 0; transform: scale(0.94) translateY(6px); } }
+.theme-fab { transition: transform 0.2s ease, box-shadow 0.25s ease; }
+.theme-fab:hover { transform: translateY(-2px); }
+
+/* animated backdrop layers */
+.fx-bg { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.fx-orb { position: absolute; border-radius: 50%; filter: blur(70px); will-change: transform; }
+.fx-grid, .fx-scan { position: absolute; inset: 0; opacity: 0; }
+
+/* ---------- Professional ("Slate" look): dark teal stage, white app card, lime accent ---------- */
+:root[data-theme="pro"] body { background: #f6f7f5; }
+:root[data-theme="pro"] ::selection { background: #bdebd3; color: #0a2422; }
+:root[data-theme="pro"] .shell { max-width: 90rem; margin: 0 auto; }
+/* edge accents: a dark rail on the left, a teal sweep on the right */
+:root[data-theme="pro"] .fx-orb { filter: none; opacity: 1; border-radius: 0; }
+:root[data-theme="pro"] .fx-orb-a { right: 0; top: 0; left: auto; bottom: auto; width: 1.6vw; min-width: 14px; height: 100vh; background: linear-gradient(180deg, #17a374 0%, #0f7f68 45%, #0b3d3a 46%, #0b3d3a 100%); border-radius: 100% 0 0 0 / 30% 0 0 0; animation: none; }
+:root[data-theme="pro"] .fx-orb-b { left: 0; top: 0; right: auto; bottom: auto; width: 8px; height: 100vh; background: #0b3d3a; clip-path: none; animation: none; }
+:root[data-theme="pro"] .fx-orb-c { display: none; }
+:root[data-theme="pro"] .fx-grid { display: none; }
+@keyframes float-shape { to { transform: translate3d(1.5rem, -1rem, 0); } }
+
+/* pill buttons, solid dark-teal primary */
+:root[data-theme="pro"] .btn-fx { border-radius: 9999px; }
+:root[data-theme="pro"] .bg-brand { background-image: none; }
+:root[data-theme="pro"] .bg-brand:hover:not(:disabled) { box-shadow: 0 8px 20px -10px rgb(8 36 38 / 0.8); transform: translateY(-1px); }
+:root[data-theme="pro"] .card-fx { box-shadow: 0 1px 2px rgb(13 43 46 / 0.05); border-radius: 1.25rem; }
+:root[data-theme="pro"] .card-fx:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -16px rgb(13 43 46 / 0.35); border-color: color-mix(in srgb, var(--color-brand) 30%, var(--color-line)); }
+:root[data-theme="pro"] h1 { letter-spacing: -0.025em; }
+:root[data-theme="pro"] [role="tablist"] { background: #e9ecea; border-color: transparent; border-radius: 9999px; padding: 0.3rem; }
+:root[data-theme="pro"] [role="tab"] { border-radius: 9999px; }
+:root[data-theme="pro"] [role="tab"][aria-selected="true"] { background: #fff; color: var(--color-ink); box-shadow: 0 1px 3px rgb(13 43 46 / 0.18); }
+:root[data-theme="pro"] input:focus, :root[data-theme="pro"] textarea:focus, :root[data-theme="pro"] select:focus { border-color: var(--color-brand); box-shadow: 0 0 0 3px #d7f23c88; outline: none; }
+
+/* Slate-style building blocks used by the home page and headers */
+.logo-mark { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; color: #19b36b; }
+.nav-pill { display: inline-flex; gap: 0.15rem; padding: 0.25rem; border-radius: 9999px; background: #ebeeec; }
+.nav-pill a { padding: 0.35rem 0.9rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; color: var(--color-ink-soft); transition: background-color 0.2s, color 0.2s; }
+.nav-pill a:hover { background: #fff; color: var(--color-ink); }
+.nav-pill a[aria-current="true"] { background: #fff; color: var(--color-ink); box-shadow: 0 1px 3px rgb(13 43 46 / 0.18); }
+.hero-frame { border-radius: 1.6rem; padding: 0.5rem; background: linear-gradient(160deg, #0e6f86 0%, #0e3a5c 55%, #0e3638 100%); box-shadow: 0 30px 60px -30px rgb(8 36 38 / 0.7); }
+.hero-frame .hero-title { padding: 0.6rem 0.9rem 0.8rem; font-weight: 800; font-size: 1.9rem; line-height: 1.05; letter-spacing: -0.02em; color: var(--color-lime); }
+.hero-frame .hero-title small { display: block; font-size: 0.8rem; font-weight: 600; color: #ffffffcc; letter-spacing: 0; margin-top: 0.3rem; }
+.float-chip { position: absolute; display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.45rem 0.8rem; border-radius: 9999px; background: #fff; color: var(--color-ink); font-size: 0.78rem; font-weight: 600; box-shadow: 0 14px 30px -12px rgb(8 36 38 / 0.5); animation: bob 6s ease-in-out infinite alternate; }
+.float-chip i { display: inline-block; width: 1.7rem; height: 0.95rem; border-radius: 9999px; background: linear-gradient(90deg, #c7ee2e 50%, #19b3d6 50%); }
+@keyframes bob { to { transform: translateY(-6px); } }
+.feature-num { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 9999px; background: var(--color-accent); color: #fff; font-weight: 800; font-size: 0.9rem; }
+
+:root[data-theme="gamer"] .shell, :root[data-theme="gamer"] .nav-pill, :root[data-theme="gamer"] .float-chip { background: transparent; }
+:root[data-theme="gamer"] .nav-pill { border: 1px solid var(--color-line); }
+:root[data-theme="gamer"] .nav-pill a:hover, :root[data-theme="gamer"] .nav-pill a[aria-current="true"] { background: var(--color-brand-soft); color: var(--color-brand); }
+:root[data-theme="gamer"] .float-chip { background: var(--color-surface); color: var(--color-ink); border: 1px solid #22d3ee66; }
+:root[data-theme="gamer"] .logo-mark { color: #22d3ee; }
+:root[data-theme="gamer"] .hero-frame { background: linear-gradient(160deg, #1b0f3a, #0c2437); box-shadow: 0 0 40px -10px #22d3ee66; }
+:root[data-theme="gamer"] .feature-num { background: #22d3ee; }
+
+/* ---------- Gamer: neon dark, animated grid, glow ---------- */
+:root[data-theme="gamer"] {
+  color-scheme: dark;
+  --font-display: "Orbitron Variable", "Bricolage Grotesque Variable", ui-sans-serif, sans-serif;
+  --font-sans: "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #e8ecff;
+  --color-ink-soft: #9aa6d6;
+  --color-paper: #070816;
+  --color-surface: #0f1126;
+  --color-line: #262a52;
+  --color-on-brand: #04121f;
+  --color-brand: #22d3ee;
+  --color-brand-deep: #67e8f9;
+  --color-brand-soft: #0c2437;
+  --color-green-mark: #14633f;
+  --color-green-ink: #5df2a1;
+  --color-green-soft: #0b2a1f;
+  --color-amber-mark: #7a5a0e;
+  --color-amber-ink: #ffd166;
+  --color-amber-soft: #2b2108;
+  --color-rose-mark: #7d1f42;
+  --color-rose-ink: #ff7da1;
+  --color-rose-soft: #2f0f1e;
+  --color-slate-mark: #343a62;
+  --color-slate-ink: #b6bfe6;
+  --color-slate-soft: #161a35;
+}
+:root[data-theme="gamer"] body { background-color: var(--color-paper); }
+:root[data-theme="gamer"] ::selection { background: #e879f9; color: #14041a; }
+:root[data-theme="gamer"] .mark { color: var(--color-ink); }
+:root[data-theme="gamer"] :focus-visible { outline-color: #e879f9; box-shadow: 0 0 12px #e879f9aa; }
+
+:root[data-theme="gamer"] .fx-orb { opacity: 0.38; }
+:root[data-theme="gamer"] .fx-orb-a { width: 34rem; height: 34rem; left: -8rem; top: -10rem; background: #7c3aed; animation: drift-a 18s ease-in-out infinite alternate; }
+:root[data-theme="gamer"] .fx-orb-b { width: 30rem; height: 30rem; right: -8rem; top: 25%; background: #0891b2; animation: drift-b 22s ease-in-out infinite alternate; }
+:root[data-theme="gamer"] .fx-orb-c { width: 24rem; height: 24rem; left: 35%; bottom: -10rem; background: #db2777; opacity: 0.28; animation: drift-a 26s ease-in-out infinite alternate-reverse; }
+:root[data-theme="gamer"] .fx-grid {
+  opacity: 0.5;
+  background-image: linear-gradient(#22d3ee22 1px, transparent 1px), linear-gradient(90deg, #22d3ee22 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 50% 30%, #000 20%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 30%, #000 20%, transparent 75%);
+  animation: grid-move 14s linear infinite;
+}
+:root[data-theme="gamer"] .fx-scan {
+  opacity: 0.5;
+  background: linear-gradient(180deg, transparent 0, #22d3ee14 50%, transparent 100%);
+  height: 30%;
+  animation: scan 7s linear infinite;
+}
+@keyframes grid-move { to { background-position: 0 48px, 48px 0; } }
+@keyframes scan { from { transform: translateY(-100%); } to { transform: translateY(420%); } }
+
+/* gamer headings, logo and numbers */
+:root[data-theme="gamer"] h1 { letter-spacing: 0.01em; background: linear-gradient(90deg, #67e8f9, #e879f9, #67e8f9); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: text-flow 6s linear infinite; }
+:root[data-theme="gamer"] h2, :root[data-theme="gamer"] h3 { color: var(--color-ink); }
+:root[data-theme="gamer"] h2 { letter-spacing: 0.02em; }
+:root[data-theme="gamer"] code, :root[data-theme="gamer"] pre, :root[data-theme="gamer"] .font-mono { font-family: "JetBrains Mono Variable", ui-monospace, monospace; }
+@keyframes text-flow { to { background-position: 200% center; } }
+
+/* gamer cards: neon edge that wakes on hover */
+:root[data-theme="gamer"] .card-fx { box-shadow: 0 0 0 1px #22d3ee12, 0 8px 24px -14px #000; background-image: linear-gradient(160deg, #ffffff06, transparent 40%); }
+:root[data-theme="gamer"] .card-fx:hover { transform: translateY(-3px); border-color: #22d3ee99; box-shadow: 0 0 0 1px #22d3ee55, 0 0 24px -4px #22d3ee66, 0 0 48px -12px #e879f966; }
+
+/* gamer buttons: glowing, with a light sweep */
+:root[data-theme="gamer"] .bg-brand { background-image: linear-gradient(135deg, #22d3ee, #818cf8 60%, #e879f9); box-shadow: 0 0 18px -4px #22d3eeaa; font-weight: 700; }
+:root[data-theme="gamer"] .bg-brand:hover:not(:disabled) { background-color: transparent; box-shadow: 0 0 26px -2px #e879f9cc; transform: translateY(-1px); }
+:root[data-theme="gamer"] .btn-fx:not(.bg-brand):hover:not(:disabled) { border-color: #22d3ee; box-shadow: 0 0 14px -2px #22d3ee88; }
+:root[data-theme="gamer"] .btn-fx { position: relative; overflow: hidden; }
+:root[data-theme="gamer"] .btn-fx::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, #ffffff40 50%, transparent 70%); transform: translateX(-120%); }
+:root[data-theme="gamer"] .btn-fx:hover:not(:disabled)::after { transform: translateX(120%); transition: transform 0.7s ease; }
+
+/* gamer form fields and chips */
+:root[data-theme="gamer"] input, :root[data-theme="gamer"] textarea, :root[data-theme="gamer"] select { color: var(--color-ink); caret-color: #22d3ee; }
+:root[data-theme="gamer"] input:focus, :root[data-theme="gamer"] textarea:focus, :root[data-theme="gamer"] select:focus { border-color: #22d3ee; box-shadow: 0 0 0 3px #22d3ee33, 0 0 18px -4px #22d3ee; outline: none; }
+:root[data-theme="gamer"] ::placeholder { color: #6671a8; }
+:root[data-theme="gamer"] .bg-green-ink, :root[data-theme="gamer"] .bg-amber-ink, :root[data-theme="gamer"] .bg-rose-ink { box-shadow: 0 0 10px currentColor; }
+:root[data-theme="gamer"] .theme-fab { border-color: #22d3ee88; box-shadow: 0 0 20px -4px #22d3ee99; animation: fab-pulse 3s ease-in-out infinite; }
+@keyframes fab-pulse { 50% { box-shadow: 0 0 28px -2px #e879f9aa; } }
+:root[data-theme="gamer"] .scroll-quiet { scrollbar-color: #22d3ee66 transparent; }
+
+/* stagger the existing .rise entrance so lists cascade in */
+.rise:nth-child(2) { animation-delay: 0.05s; }
+.rise:nth-child(3) { animation-delay: 0.1s; }
+.rise:nth-child(4) { animation-delay: 0.15s; }
+.rise:nth-child(n+5) { animation-delay: 0.2s; }
+
+/* motion off: freeze the backdrop and every effect above */
+@media (prefers-reduced-motion: reduce) {
+  .fx-orb, .fx-grid, .fx-scan, .theme-fab, .float-chip, :root[data-theme] h1 { animation: none !important; }
+  .card-fx:hover, .theme-fab:hover { transform: none !important; }
+}
+@media print { .fx-bg, .theme-switch { display: none !important; } body, :root[data-theme] body { background: #fff; } .app-layer { padding: 0 !important; } .shell { box-shadow: none !important; border-radius: 0 !important; } }
+
+/* ---- rebuilt home page tiles ---- */
+.text-accent { color: var(--color-accent); }
+.tile-dark, .tile-soft { border-radius: 1.9rem; padding: 2rem; }
+.tile-dark { background: #12302e; color: #fff; }
+.tile-soft { background: #e8f1ed; color: var(--color-ink); }
+.tile-icon { display: inline-grid; place-items: center; width: 4rem; height: 4rem; border-radius: 1.2rem; background: #1b4a43; color: #3ddc97; font-size: 1.8rem; }
+.tile-icon-light { background: #fff; color: var(--color-accent); box-shadow: 0 6px 18px -10px rgb(15 61 58 / 0.4); }
+.eyebrow { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-accent); }
+.step-chip { white-space: nowrap; border-radius: 9999px; background: #e4f4ec; color: var(--color-green-ink); padding: 0.4rem 0.9rem; font-size: 0.85rem; font-weight: 700; }
+:root[data-theme="gamer"] .tile-dark { background: #0f1126; border: 1px solid #22d3ee55; }
+:root[data-theme="gamer"] .tile-soft { background: #0c2437; color: var(--color-ink); }
+:root[data-theme="gamer"] .tile-icon-light { background: #0f1126; }
+:root[data-theme="gamer"] .step-chip { background: #0c2437; color: #67e8f9; }
+:root[data-theme="gamer"] .text-accent { color: #e879f9; }
+:root[data-theme="gamer"] .eyebrow { color: #22d3ee; }
+:root[data-theme="pro"] .app-layer { padding-inline: 14px; }

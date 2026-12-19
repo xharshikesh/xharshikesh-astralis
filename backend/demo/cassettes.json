@@ -1,0 +1,70 @@
+{
+ "32bc266524358b4d62b7c2ed5d62ad73f28721e12cfe788486a1acd7141d4ddc": {
+  "project_type": "website",
+  "messages": [
+   "Hi! I need a website for my bakery. Should look modern and clean, and customers should be able to order online. I need it live before my shop's anniversary sale. Budget is around 20k."
+  ],
+  "extraction": {
+   "requirements": [
+    {
+     "text": "A website for a bakery",
+     "quote": "website for my bakery",
+     "covers": [
+      "goal"
+     ],
+     "partial": [],
+     "done_when": "The bakery website is live",
+     "polarity": "include"
+    },
+    {
+     "text": "Modern and clean look",
+     "quote": "modern and clean",
+     "covers": [
+      "design"
+     ],
+     "partial": [],
+     "done_when": "The client approves the design as modern and clean",
+     "polarity": "include"
+    },
+    {
+     "text": "Customers can order online",
+     "quote": "order online",
+     "covers": [
+      "features"
+     ],
+     "partial": [],
+     "done_when": "A customer can place an order on the site",
+     "polarity": "include"
+    },
+    {
+     "text": "Live before the anniversary sale (no date given)",
+     "quote": "before my shop's anniversary sale",
+     "covers": [],
+     "partial": [],
+     "done_when": "The site is live before the sale starts",
+     "polarity": "include"
+    },
+    {
+     "text": "Budget around 20k (currency not stated)",
+     "quote": "Budget is around 20k",
+     "covers": [],
+     "partial": [],
+     "done_when": "The work is delivered within the agreed budget",
+     "polarity": "include"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "The site should work well on mobile phones"
+    },
+    {
+     "text": "Website text is in English"
+    },
+    {
+     "text": "A product menu with prices is shown"
+    }
+   ]
+  },
+  "source": "hand-written example from the Round 1 plan (not a live AI run)"
+ }
+}
